@@ -31,6 +31,8 @@ As on admin ,I want to maintian the list of equipment and tools in the departmen
 
 3.4 สามารถเพิ่มรายการครุภัณฑ์ โดยคลิกที่ Add item -> เลือกชื่อครุภัณฑ์, รหัส, ที่อยู่, สถานะ -> ยืนยัน ดังรูป
 
+[[https://sv1.picz.in.th/images/2020/02/18/xUWT4l.png]]
+
 
 
 
