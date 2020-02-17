@@ -7,6 +7,7 @@ As on admin ,I want to maintian the list of equipment and tools in the departmen
       http://10.199.66.227/SoftEn2020/Sec02/Sao%20Lak%20Wari/webcs/index.php#
 
 3.แล้วจะปรากฏหน้า Home ดังนี้
+[[https://sv1.picz.in.th/images/2020/02/18/xQF3a2.png]]
 
 
 
