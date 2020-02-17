@@ -23,6 +23,10 @@ As on admin ,I want to maintian the list of equipment and tools in the departmen
 
 
 
+3.3 สามารถลบรายการครุภัณฑ์ โดยคลิกที่ ลบ -> OK เพื่อยันยืนการลบ ดังรูป
+
+[[https://sv1.picz.in.th/images/2020/02/18/xQMsRv.png]]
+
 
 
 
