@@ -5,14 +5,21 @@ As on admin ,I want to maintian the list of equipment and tools in the departmen
 1.เชื่อม VPN KKU (โดยสามารถดูรายอะเอียดการติดตั้งVPN KKUได้ที่ https://vpn-portal.kku.ac.th/)
 
 2.เมื่อทำการเชื่อม VPN KKU เสร็จเรียบร้อยแล้ว ให้เข้าไปที่หน้า Home Page 
-      http://10.199.66.227/SoftEn2020/Sec02/Sao%20Lak%20Wari/webcs/index.php#
+      http://10.199.66.227/SoftEn2020/Sec02/Sao%20Lak%20Wari
 
 3.แล้วจะปรากฏหน้า Home ดังนี้
 [[https://sv1.picz.in.th/images/2020/02/18/xQF3a2.png]]
 
 
-3.1 สามารถเลือกหมวดหมู่เพื่อดูรายละเอียดของครุภัณฑ์
+3.1 สามารถเลือกหมวดหมู่เพื่อดูรายละเอียดของครุภัณฑ์ โดยคลิกที่ ดูข้อมูล -> จะแสดงรายละเอียด ดังรูป
+
 [[https://sv1.picz.in.th/images/2020/02/18/xQFery.png]]
+
+
+
+3.2 สามารถแก้ไขรายละเอียดของครุภัณฑ์ โดยคลิกที่ แก้ไข -> โดยสามารถแก้ไขรายละเอียด(ที่อยู่ครุภัณฑ์,สถานะครุภัณฑ์) -> ยืนยัน ดังรูป
+
+[[https://sv1.picz.in.th/images/2020/02/18/xQIGtI.png]]
 
 
 
