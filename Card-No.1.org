@@ -27,7 +27,7 @@ As on admin ,I want to maintian the list of equipment and tools in the departmen
 
 3.2 สามารถแก้ไขรายละเอียดของครุภัณฑ์ โดยคลิกที่ แก้ไข -> แก้ไขที่อยู่ ,สถานะ -> ยืนยัน ดังรูป
 
-[[https://sv1.picz.in.th/images/2020/02/18/xQIGtI.png]]
+[[https://www.img.live/images/2020/02/18/Annotation2020-02-18100149.png]]
 
 
 
