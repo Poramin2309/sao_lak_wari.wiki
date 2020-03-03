@@ -1,2 +1,3 @@
 As on admin ,I want to maintian the list of equipment and tools in the department.So that I can keep the information up-to-date.
-![](https://www.img.in.th/image/TQjEpl)
+
+[[https://www.img.in.th/image/TQjEpl]]
